@@ -2,6 +2,7 @@ import { useState } from 'react'
 // import heroImg from './assets/hero.png'
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
+import { Start } from './Components'
 import './App.css'
 
 function App() {
@@ -10,6 +11,8 @@ function App() {
   return (
     <>
       <section id="center">
+
+        <Start/>
        
       </section>
     </>
